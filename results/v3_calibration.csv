@@ -1,0 +1,4 @@
+task,temperature,ece_before,ece_after
+films,2.165,0.0454,0.0019
+mmdec,1.849,0.0897,0.0223
+sciqa,2.744,0.0899,0.0314
